@@ -22,7 +22,7 @@ Searching using either `episode` or `tv series` type will return the same result
 
 
 ## Output Results
-### Invalid links
+### No query
 ```js
 [
     {
