@@ -25,12 +25,12 @@ The language parameter is **OPTIONAL**. If you don't provide any specific langua
 
 ### Valid URL
 #### No Result
-```
+```js
 []
 ```
 
 #### Results Found
-```
+```js
 {
     // TBA
 }
