@@ -18,9 +18,11 @@ The language parameter is **OPTIONAL**. If you don't provide any specific langua
 ## Output Results
 ### Invalid URL
 ```js
-{
-    "err": "Provide a search query."
-}
+[
+    {
+        "err": "Provide a search query."
+    }
+]
 ```
 
 ### Valid URL
@@ -31,9 +33,14 @@ The language parameter is **OPTIONAL**. If you don't provide any specific langua
 
 #### Results Found
 ```js
-{
-    // TBA
-}
+[
+    {
+        "title": String,
+        "name": String,
+        "language": String,
+        "downloadUrl": String
+    }
+]
 ```
 
 
