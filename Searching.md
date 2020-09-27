@@ -6,12 +6,12 @@ You will use this endpoint to search for subtitles. There are 2 parameters you s
 ## Parameters
 ### Query
 
-Default: `None`
+Default: `None`\
 The query parameter is **REQUIRED**. If not provided, you will be given a JSON result with key of `err` followed by the message `Provide a search query.` as value.
 
 
 ### Language
-Default: `eng`
+Default: `eng`\
 The language parameter is **OPTIONAL**. If you don't provide any specific language, you will be given a JSON result of all subtitles with English language.
 
 
