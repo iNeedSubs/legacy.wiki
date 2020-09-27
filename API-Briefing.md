@@ -8,4 +8,4 @@ BASE_URL: https://subtitles-app.herokuapp.com/api
 
 ## Endpoints
 
-Searching: `/search`
+[Searching](Searching): `/search`
