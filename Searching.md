@@ -15,6 +15,12 @@ Default: `eng`\
 The language parameter is **OPTIONAL**. If you don't provide any specific language, you will be given a JSON result of all subtitles with English language.
 
 
+### Type
+Default: `movie`\
+The type parameter is **OPTIONAL**. Available types: `movie`, `episode`, `tv series`.\
+Searching using either `episode` or `tv series` type will return the same results.
+
+
 ## Output Results
 ### Invalid URL
 ```js
