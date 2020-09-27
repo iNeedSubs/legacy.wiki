@@ -22,7 +22,7 @@ Searching using either `episode` or `tv series` type will return the same result
 
 
 ## Output Results
-### Invalid URL
+### Invalid links
 ```js
 [
     {
@@ -31,7 +31,7 @@ Searching using either `episode` or `tv series` type will return the same result
 ]
 ```
 
-### Valid URL
+### Valid links
 #### No Result
 ```js
 []
