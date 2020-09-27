@@ -54,6 +54,7 @@ Searching using either `episode` or `tv series` type will return the same result
 ```
 https://subtitles-app.herokuapp.com/api/search/?query=oregairu
 https://subtitles-app.herokuapp.com/api/search/?query=oregairu&language=chi
+https://subtitles-app.herokuapp.com/api/search/?query=oregairu&language=chi&type=episode
 ```
 
 ## Examples of invalid links
