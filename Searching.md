@@ -1,6 +1,6 @@
 # Searching
 
-Endpoint: `/search`
+Endpoint: `/search`\
 You will use this endpoint to search for subtitles. There are 2 parameters you should consider: `query` and `language`.
 
 ## Parameters
