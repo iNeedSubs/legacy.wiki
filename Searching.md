@@ -61,5 +61,4 @@ https://subtitles-app.herokuapp.com/api/search/?query=oregairu&language=chi&type
 ```
 https://subtitles-app.herokuapp.com/api/search
 https://subtitles-app.herokuapp.com/api/search?query=oregairu
-https://subtitles-app.herokuapp.com/api/search/?query=oregairu?language=chi
 ```
