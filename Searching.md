@@ -1,62 +1,125 @@
-Endpoint: `/search`\
-You will use this endpoint to search for subtitles. There are 3 parameters you should consider: `query`, `language` and `type`. This will only return results by sending `GET` requests.
+# Endpoint: `/search`
+Accepted request methods: `GET`. Every other request methods will be denied and raise a `405 Method Not Allowed` error.\
+There are 3 different sub endpoints for searching: `movie`, `show` and `subtitles`.\
+This page will cover the all-purpose search endpoint i.e. you can search for anything using this single endpoint.
+
+Example:
+
+```
+/api/v1/search?query=avengers&type=movie&return=subtitles&lang=eng
+```
+N.B. The word "media" is used as a general purpose word describing either a movie or a tv show.
+
 
 ## Parameters
 ### Query
 
 Default: `None`\
-The query parameter is **REQUIRED**. If not provided, you will be given a JSON result with key of `err` followed by the message `Provide a search query.` as value.
+Parameter name: `query`\
+This parameter is **REQUIRED**. Provide the title of any media to search for. If no query has been provided, you will receive a `400 BAD REQUEST` error returning a JSON object with property `detail` containing an error message.
 
 
 ### Language
+
 Default: `eng`\
-The language parameter is **OPTIONAL**. If you don't provide any specific language, you will be given a JSON result of all subtitles with English language.
+Parameter name: `lang`\
+Available options: [Language Page](#TBA)\
+This parameter is **OPTIONAL**. Only needed if the [`return`](#Return) parameter is set to `subtitles`. If you want the subtitles for every languages to be found then set the parameter to `null` or `None`.
+
+
+### Return
+
+Default: `media`\
+Parameter name: `return`\
+Available options: `media`, `subtitles`\
+This parameter is **OPTIONAL**. Define what needs to be returned. If this is set to `media`, it will return results for _movies_ by default as this is controlled by the [`type`](#Type) parameter.
 
 
 ### Type
+
 Default: `movie`\
-The type parameter is **OPTIONAL**. Available types: `movie`, `episode`, `tv series`.\
-Searching using either `episode` or `tv series` type will return the same results.
+Parameter name: `type`\
+Available options: `movie`, `tv`\
+The type parameter is **OPTIONAL**. Define the type of media to be returned. If this is set to `tv` and [`return`](#Return) is set to `subtitles` then the results will have an extra property of `episode` to define what episode the show belongs to.
 
 
 ## Output Results
-### No query
+### Invalid parameters
+#### No query
+
 ```js
-[
-    {
-        "err": "Provide a search query."
-    }
-]
+{"detail": "Provide a search query."}
 ```
 
-### Valid links
+
+#### Invalid media type
+
+```js
+{"detail": "Unknown media type provided: movie or tv"}
+```
+
+
+#### Invalid return type
+
+```js
+{"detail": "Unknown return type provided: media or subtitles."}
+```
+
+
+#### Invalid request method
+
+```js
+{"detail": "Method "<method_provided>" not allowed."}
+```
+
+
+### Valid parameters
 #### No Result
+
 ```js
 []
 ```
 
+
 #### Results Found
+
+This results returned are the same for the 3 other respective endpoints.
+
+
+##### Media
+
+Release date format: `yyyy-mm-dd`
 ```js
 [
     {
-        "title": String,
-        "name": String,
-        "language": String,
-        "downloadUrl": String
+        title: String,
+        poster: String,
+        banner: String,
+        imdb_id: String,
+        release_date: String
     }
 ]
 ```
 
 
-## Examples of valid links
-```
-https://subtitles-app.herokuapp.com/api/search/?query=oregairu
-https://subtitles-app.herokuapp.com/api/search/?query=oregairu&language=chi
-https://subtitles-app.herokuapp.com/api/search/?query=oregairu&language=chi&type=episode
-```
+##### Subtitles
 
-## Examples of invalid links
-```
-https://subtitles-app.herokuapp.com/api/search
-https://subtitles-app.herokuapp.com/api/search?query=oregairu
+`title` is the title of the show.\
+`name` is the name of the subtitle file.
+`episode` will not be in the results if the media type is `movie`.
+
+```js
+[
+    {
+        title: String,
+        poster?: String,
+        banner?: String,
+        imdb_id: String,
+        release_date: String,
+        name: String,
+        language: String,
+        download_url: String,
+        episode?: String | undefined
+    }
+]
 ```
