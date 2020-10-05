@@ -83,7 +83,7 @@ The type parameter is **OPTIONAL**. Define the type of media to be returned. If 
 
 #### Results Found
 
-This results returned are the same for the 3 other respective endpoints.
+The results returned are the same for the 3 other respective endpoints.
 
 
 ##### Media
