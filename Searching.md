@@ -104,7 +104,7 @@ Release date format: `yyyy-mm-dd`
 
 ##### Subtitles
 
-`title` is the title of the show.\
+`title` is the title of the media.\
 `name` is the name of the subtitle file.\
 `episode` will not be in the results if the media type is `movie`.
 
