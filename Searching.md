@@ -23,7 +23,7 @@ This parameter is **REQUIRED**. Provide the title of any media to search for. If
 
 Default: `eng`\
 Parameter name: `lang`\
-Available options: [Language Page](#TBA)\
+Available options: [Language Page](https://github.com/Spimy/Subtitles/blob/master/src/ts/languages.ts)\
 This parameter is **OPTIONAL**. Only needed if the [`return`](#return-type) parameter is set to `subtitles`. If you want the subtitles for every languages to be found then set the parameter to `null` or `None`.
 
 
