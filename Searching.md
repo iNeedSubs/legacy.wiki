@@ -24,23 +24,23 @@ This parameter is **REQUIRED**. Provide the title of any media to search for. If
 Default: `eng`\
 Parameter name: `lang`\
 Available options: [Language Page](#TBA)\
-This parameter is **OPTIONAL**. Only needed if the [`return`](#Return) parameter is set to `subtitles`. If you want the subtitles for every languages to be found then set the parameter to `null` or `None`.
+This parameter is **OPTIONAL**. Only needed if the [`return`](#return-type) parameter is set to `subtitles`. If you want the subtitles for every languages to be found then set the parameter to `null` or `None`.
 
 
-### Return
+### Return Type
 
 Default: `media`\
 Parameter name: `return`\
 Available options: `media`, `subtitles`\
-This parameter is **OPTIONAL**. Define what needs to be returned. If this is set to `media`, it will return results for _movies_ by default as this is controlled by the [`type`](#Type) parameter.
+This parameter is **OPTIONAL**. Define what needs to be returned. If this is set to `media`, it will return results for _movies_ by default as this is controlled by the [`media`](#media-type) parameter.
 
 
-### Type
+### Media Type
 
 Default: `movie`\
 Parameter name: `type`\
 Available options: `movie`, `tv`\
-The type parameter is **OPTIONAL**. Define the type of media to be returned. If this is set to `tv` and [`return`](#Return) is set to `subtitles` then the results will have an extra property of `episode` to define what episode the show belongs to.
+The type parameter is **OPTIONAL**. Define the type of media to be returned. If this is set to `tv` and [`return`](#return-type) is set to `subtitles` then the results will have an extra property of `episode` to define what episode the show belongs to.
 
 
 ## Output Results
