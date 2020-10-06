@@ -57,11 +57,12 @@ Returns: `Error`
 
 ```js
 {
-  errType: String
+  details: String
+  errType: ErrType
 }
 ```
 
-##### Possible Types
+###### ErrType Schema
 
 `NO_ID` - No IMDB ID has been passed
 
