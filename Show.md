@@ -40,11 +40,12 @@ Returns: `Error`
 
 ```js
 {
-  errType: String
+  details: String
+  errType: ErrType
 }
 ```
 
-##### Possible Types
+###### ErrType Schema
 
 `NO_QUERY` - No query has been passed or passed empty string
 
