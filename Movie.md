@@ -48,4 +48,4 @@ Returns: `Error`
 
 `NO_QUERY` - No query has been passed or passed empty string
 
-`INVALID_REQUEST_METHOD` - Used the wrong request method to make the request
+`INVALID_REQUEST_METHOD` - Used wrong method to make the request
