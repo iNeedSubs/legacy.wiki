@@ -46,6 +46,6 @@ Returns: `Error`
 
 ##### Possible Types
 
-`NO_QUERY` - No query has been passed
+`NO_QUERY` - No query has been passed or passed empty string
 
-`INVALID_REQUEST_METHOD` - Uses the wrong request method to make the request
+`INVALID_REQUEST_METHOD` - Used the wrong request method to make the request
