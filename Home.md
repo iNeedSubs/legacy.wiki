@@ -5,5 +5,5 @@ This covers everything you need to know about using the API. Note that some of t
 ### Search
 - [Movie](../Search-for-a-movie)
 - [Show](../Search-for-a-show)
-### Subtitles
+### Get Subtitles
 - [Movie](../Get-subtitles-for-a-movie)
