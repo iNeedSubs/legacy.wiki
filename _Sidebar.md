@@ -8,5 +8,5 @@
 - [Movie](Movie)
 - [Show](Show)
 ### Subtitles
-- [Movie](Movie)
-- [Show](Show)
+- [Movie](Subtitles-Movie)
+- [Show](Subtitles-Show)
