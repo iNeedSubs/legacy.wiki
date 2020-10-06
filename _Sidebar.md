@@ -9,4 +9,3 @@
 - [Show](Show)
 ### Subtitles
 - [Movie](Subtitles-Movie)
-- [Show](Subtitles-Show)
