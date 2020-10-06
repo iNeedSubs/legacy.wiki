@@ -1,7 +1,5 @@
 ## GET `/api/v1/search/movie`
 
-Search for a movie
-
 ### Parameters
 
 `query` *(required)*
