@@ -4,9 +4,9 @@
 - [Searching](Searching)
 
 ## Temp
-### [Search](Temp-Search)
+### Search
 - [Movie](Movie)
 - [Show](Show)
-### [Subtitles](Temp-Subtitles)
+### Subtitles
 - [Movie](Movie)
 - [Show](Show)
