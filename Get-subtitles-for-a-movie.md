@@ -1,7 +1,5 @@
 ## GET `/api/v1/subtitles/movie`
 
-Get subtitle files for a movie
-
 ### Parameters
 
 `imdb_id` *(required)*
