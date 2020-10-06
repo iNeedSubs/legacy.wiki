@@ -1,7 +1,5 @@
 ## GET `/api/v1/search/show`
 
-Search for a show
-
 ### Parameters
 
 `query` *(required)*
