@@ -45,7 +45,7 @@ Returns: `Error`
 }
 ```
 
-###### ErrType Schema
+###### Possible Types
 
 `NO_QUERY` - No query has been passed or passed empty string
 
