@@ -62,7 +62,7 @@ Returns: `Error`
 }
 ```
 
-###### ErrType Schema
+###### Possible Types
 
 `NO_ID` - No IMDB ID has been passed
 
