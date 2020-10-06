@@ -1,1 +1,1 @@
- 
+[Go back to home page](https://github.com/Spimy/Subtitles/wiki/)
