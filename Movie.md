@@ -23,8 +23,8 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 ```js
 {
   title: String,
-  poster: String | undefined,
-  banner: String | undefined,
+  poster: String | null,
+  banner: String | null,
   imdb_id: String,
   release_date: String
 }
