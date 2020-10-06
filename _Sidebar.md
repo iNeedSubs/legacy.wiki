@@ -1,6 +1,6 @@
 ## API
 ### Search
 - [Movie](Search-for-a-movie)
-- [Show](Show)
+- [Show](Search-for-a-show)
 ### Subtitles
 - [Movie](Subtitles-Movie)
