@@ -40,6 +40,7 @@ Returns: `Error`
 
 ```js
 {
+  details: String,
   errType: String
 }
 ```
