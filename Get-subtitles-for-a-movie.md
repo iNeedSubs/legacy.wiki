@@ -1,28 +1,25 @@
 ## GET `/api/v1/subtitles/movie`
 
-### Parameters
+### Query Strings
 
-`imdb_id` *(required)*
+| Required |   Name    |    Default    |  Accepts   | Description                                                                                                                                                   |
+| :------: | :-------: | :-----------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|    ✔️     | `imdb_id` |     Empty     |  `String`  | Specify the IMDB ID of the movie to get the subtitles from.                                                                                                   |
+|          |  `lang`   | All languages | `LangCode` | Specify the language of the subtitles, check [here](https://github.com/Spimy/Subtitles/blob/master/src/ts/languages.ts) for the full list of available codes. |
 
-Specify the IMDB ID of the movie to get the subtitles from.
+#### Example paths
 
-`lang` *(optional)*
+Get all subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200`
 
-Default: all languages
+Get russian subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=ru`
 
-Only accepts: `LangCode`
-
-Specify the language of the subtitles needed, check [here](https://github.com/Spimy/Subtitles/blob/master/src/ts/languages.ts) for the full list of available language codes.
-
-### Responses
-
-#### Success
+### ✅ Success Response
 
 Code: `200`
 
 Returns: `MovieSubtitles | EmptyList`
 
-##### MovieSubtitles Schema
+#### MovieSubtitles Schema
 
 The `release_date` property is following `yyyy-mm-dd` date format.
 
@@ -36,7 +33,7 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 }
 ```
 
-##### Subtitle Schema
+#### Subtitle Schema
 
 ```js
 {
@@ -45,13 +42,11 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 }
 ```
 
-#### Error
-
-Code: `405`
+### ❌ Error Response
 
 Returns: `Error`
 
-##### Error Schema
+#### Error Schema
 
 ```js
 {
@@ -60,12 +55,11 @@ Returns: `Error`
 }
 ```
 
-###### Possible Types
+#### Possible Types
 
-`NO_ID` - No IMDB ID has been passed
-
-`WRONG_ID` - Movie with that IMDB ID does not exist
-
-`WRONG_LANG_CODE` - Unrecognized language code used
-
-`INVALID_REQUEST_METHOD` - Used wrong method to make the request
+| Status Code | ErrType              | Description                           |
+| ----------- | -------------------- | ------------------------------------- |
+| 400         | `WRONG_LANG_CODE`    | Unrecognized language code used       |
+| 400         | `NO_ID`              | No ID has been passed                 |
+| 404         | `WRONG_ID`           | Movie with that ID does not exist     |
+| 405         | `INVALID_REQ_METHOD` | Used wrong method to make the request |
