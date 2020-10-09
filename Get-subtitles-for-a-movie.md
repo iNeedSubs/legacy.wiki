@@ -4,7 +4,7 @@
 
 | Required |   Name    |    Default    |  Accepts   | Description                                                                                                                                                   |
 | :------: | :-------: | :-----------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|    ✔️     | `imdb_id` |     Empty     |  `String`  | Specify the IMDB ID of the movie to get the subtitles from.                                                                                                   |
+|    ✅     | `imdb_id` |     Empty     |  `String`  | Specify the IMDB ID of the movie to get the subtitles from.                                                                                                   |
 |          |  `lang`   | All languages | `LangCode` | Specify the language of the subtitles, check [here](https://github.com/Spimy/Subtitles/blob/master/src/ts/languages.ts) for the full list of available codes. |
 
 #### Example paths
@@ -13,7 +13,7 @@ Get all subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200`
 
 Get russian subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=ru`
 
-### ✅ Success Response
+### ✔️ Success Response
 
 Code: `200`
 
