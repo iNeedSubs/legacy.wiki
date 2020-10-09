@@ -1,20 +1,22 @@
 ## GET `/api/v1/search/movie`
 
-### Parameters
+### Query Strings
 
-`query` *(required)*
+| Required |  Name   | Default | Accepts  | Description                                  |
+| :------: | :-----: | :-----: | :------: | -------------------------------------------- |
+|    ✔️     | `query` |  Empty  | `String` | Specify the name of the movie to search for. |
 
-Specify the name of the movie to search for.
+#### Example paths
 
-### Responses
+Search for a movie: `/api/v1/search/movie?query=a%20quiet%20place`
 
-#### Success
+### ✅ Success Response
 
 Code: `200`
 
 Returns: `Array<Movie>`
 
-##### Movie Schema
+#### Movie Schema
 
 The `release_date` property is following `yyyy-mm-dd` date format.
 
@@ -28,9 +30,7 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 }
 ```
 
-#### Error
-
-Code: `405`
+### ❌ Error Response
 
 Returns: `Error`
 
@@ -43,8 +43,10 @@ Returns: `Error`
 }
 ```
 
-###### Possible Types
+#### Possible Types
 
-`NO_QUERY` - No query has been passed or passed empty string
+| Status Code | ErrType              | Description                                     |
+| ----------- | -------------------- | ----------------------------------------------- |
+| 400         | `NO_QUERY`           | No query has been passed or passed empty string |
+| 405         | `INVALID_REQ_METHOD` | Used wrong method to make the request           |
 
-`INVALID_REQUEST_METHOD` - Used wrong method to make the request
