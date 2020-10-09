@@ -4,13 +4,13 @@
 
 | Required |  Name   | Default | Accepts  | Description                                  |
 | :------: | :-----: | :-----: | :------: | -------------------------------------------- |
-|    ✔️     | `query` |  Empty  | `String` | Specify the name of the movie to search for. |
+|    ✅     | `query` |  Empty  | `String` | Specify the name of the movie to search for. |
 
 #### Example paths
 
 Search for a movie: `/api/v1/search/movie?query=a%20quiet%20place`
 
-### ✅ Success Response
+### ✔️ Success Response
 
 Code: `200`
 
