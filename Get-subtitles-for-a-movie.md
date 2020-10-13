@@ -9,9 +9,7 @@
 
 #### Example paths
 
-Get all subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200`
-
-Get russian subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=ru`
+Get english subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=eng`
 
 ### ✔️ Success Response
 
