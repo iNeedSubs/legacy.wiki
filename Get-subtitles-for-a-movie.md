@@ -29,6 +29,7 @@ The `release_date` property is following `yyyy-mm-dd` date format.
   poster: String | null,
   banner: String | null,
   release_date: String,
+  available_langs: Array<Language>,
   subtitles: Array<Subtitle>
 }
 ```
@@ -38,7 +39,9 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 ```js
 {
   file_name: String,
+  language: String,
   download_url: String,
+  episode: Number | undefined
 }
 ```
 
