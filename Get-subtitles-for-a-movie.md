@@ -27,7 +27,7 @@ The `release_date` property is following `yyyy-mm-dd` date format.
   poster: String | null,
   banner: String | null,
   release_date: String,
-  available_langs: Array<Language>,
+  available_langs: Array<LangCode>,
   subtitles: Array<Subtitle>
 }
 ```
