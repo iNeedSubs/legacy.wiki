@@ -8,7 +8,7 @@
 
 #### Example paths
 
-Search: `/api/v1/subtitles/movie?query=scandal`
+Search: `/api/v1/subtitles/show?query=scandal`
 
 ### ✔️ Success Response
 
