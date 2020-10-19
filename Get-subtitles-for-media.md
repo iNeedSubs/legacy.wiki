@@ -35,8 +35,8 @@ The `release_date` property is following `yyyy-mm-dd` date format.
   file_name: String,
   language: String,
   download_url: String,
-  season: Number,
-  episode: Number
+  season?: Number,
+  episode?: Number
 }
 ```
 
