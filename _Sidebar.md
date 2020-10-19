@@ -3,6 +3,6 @@
 [Home](https://github.com/Spimy/Subtitles/wiki)
 
 ### Media
-- [Search](Search-for-a-media)
-- [Data](Get-data-for-a-media)
-- [Subtitles](Get-subtitles-for-a-media)
+- [Search](Search-for-media)
+- [Data](Get-data-for-media)
+- [Subtitles](Get-subtitles-for-media)
