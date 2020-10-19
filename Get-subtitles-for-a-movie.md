@@ -9,7 +9,7 @@
 
 #### Example paths
 
-Get english subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=eng`
+Get English subtitles: `/api/v1/subtitles/movie?imdb_id=tt6644200&lang=eng`
 
 ### ✔️ Success Response
 
@@ -23,10 +23,6 @@ The `release_date` property is following `yyyy-mm-dd` date format.
 
 ```js
 {
-  title: String,
-  poster: String | null,
-  banner: String | null,
-  release_date: String,
   available_langs: Array<LangCode>,
   subtitles: Array<Subtitle>
 }
