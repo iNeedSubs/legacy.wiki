@@ -1,22 +1,22 @@
-## GET `/api/v1/media/movie`
+## GET `/api/v1/media`
 
 ### Query Strings
 
 | Required |   Name    | Default | Accepts  | Description                              |
 | :------: | :-------: | :-----: | :------: | ---------------------------------------- |
-|    ✅     | `imdb_id` |  Empty  | `String` | Specify the IMDB ID of the movie to get. |
+|    ✅     | `imdb_id` |  Empty  | `String` | Specify the IMDB ID of the media to get. |
 
 #### Example paths
 
-Get a movie: `/api/v1/media/movie?imdb_id=tt6644200`
+Get a media: `/api/v1/media?imdb_id=tt6644200`
 
 ### ✔️ Success Response
 
 Code: `200`
 
-Returns: `Movie`
+Returns: `Media`
 
-#### Movie Schema
+#### Media Schema
 
 The `release_date` property is following `yyyy-mm-dd` date format.
 
