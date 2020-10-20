@@ -48,7 +48,7 @@ Returns: `Error`
 
 ```js
 {
-  details: String
+  detail: String
   errType: ErrType
 }
 ```
